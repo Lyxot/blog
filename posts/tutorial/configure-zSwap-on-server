@@ -190,7 +190,8 @@
   Snackbar: undefined,
   infinitegrid: {
     js: '/blog/pluginsSrc/@egjs/infinitegrid/dist/infinitegrid.min.js',
-    buttonText: '加载更多'
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
   },
   isPhotoFigcaption: false,
   islazyloadPlugin: false,
